@@ -25,6 +25,10 @@ body {
     font-family: "ComicSans", 'Courier New', Courier, monospace;
 }
 
+h1 {
+    font-size: 1.5em;
+}
+
 h3 {
     color: greenyellow;
     font-size: 15px;
@@ -67,6 +71,14 @@ h3 {
     left: 0;
     right: 0;
     margin: auto;
+}
+
+.smallbutton:hover {
+    filter: brightness(50%);
+}
+
+.smallbutton:active {
+    filter: brightness(80%);
 }
 
 .intropic {
@@ -125,6 +137,14 @@ h3 {
     height: auto;
     user-select: none;
     position: relative;
+}
+
+.button:hover {
+    filter: brightness(50%);
+}
+
+.button:active {
+    filter: brightness(80%);
 }
 
 #alien {
